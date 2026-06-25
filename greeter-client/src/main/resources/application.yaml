@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: greeter-client
+  grpc:
+    client:
+      channel:
+        greeter:
+          target: "static://localhost:9090"
